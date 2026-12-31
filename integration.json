@@ -1,0 +1,91 @@
+{
+  "contract": 1,
+  "name": "rapidoc",
+  "version": "16.2.0",
+  "elements": [
+    "rapi-doc",
+    "rapi-doc-mini",
+    "oauth-receiver"
+  ],
+  "cdn": "https://cdn.jsdelivr.net/npm/rapidoc@16.2.0/dist/",
+  "files": {
+    "rapidoc-min.js": {
+      "role": "script",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 769199,
+      "integrity": "sha384-TrXlsoy10rhGuWeD1dz2QJiy7NllzZXlwjjwsGrGZMYPwvq8PTyqyJnxdS7L9xMs"
+    },
+    "rapidoc-min.js.LICENSE.txt": {
+      "role": "license",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 19447,
+      "integrity": "sha384-sP9foWwSZtg4XiBcdzeJochf1deW2VwwVXX1waQroGcecRAu/Ze2vmeq4B+RcN6A"
+    },
+    "oauth-receiver.html": {
+      "role": "oauth-receiver",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 236,
+      "integrity": "sha384-rfos5ZPmmjObE/xd+YkxUxo2Pj7jgdyLD4FaC9OiacqFZIh53ENId1EYcXyOCcLW"
+    },
+    "rapidoc-flow-min.js": {
+      "role": "flow-script",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 366048,
+      "integrity": "sha384-fTlKUslma73PcKDPjlH4pZNWhCd5+QQSSBSIIgO5qTyG63ZPXfxN6bT0lGmo6Z2U"
+    },
+    "rapidoc-flow-min.js.LICENSE.txt": {
+      "role": "flow-license",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 8658,
+      "integrity": "sha384-54ZU3GNHQzh7m4ks9lzrJn/4nBQjDNqO8msUnROkZvWuNrSB1++ntpfaik4g2zex"
+    },
+    "lang/ar.js": {
+      "role": "language",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 37135,
+      "integrity": "sha384-QxMHywqCjTlGjuSGwwcDXqryOIkLc5e+SXD8/fSacb62cv5A56sSgTqfK7NSj2Jh"
+    },
+    "lang/de.js": {
+      "role": "language",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 14344,
+      "integrity": "sha384-WXS/jC2SFE1rZ9r2QjIwBcYvoeLoU3RzIOrP6pntduu6J43ZhOgkVMnx+2HnBGIn"
+    },
+    "lang/es.js": {
+      "role": "language",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 15111,
+      "integrity": "sha384-w/t3FfqWTMuQXjL30IQS6GqDo5RU209eJsGVfxx36ZJ3Rnpv1JiccZDvo3xy1sYQ"
+    },
+    "lang/fr.js": {
+      "role": "language",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 15651,
+      "integrity": "sha384-l+OgPZOK1hmLK40Fz2CqV+ohOf9rVIJezfeZvn9bJf9n0oEvkItkWVN01S4JJ51s"
+    },
+    "lang/ja.js": {
+      "role": "language",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 25656,
+      "integrity": "sha384-SxLeHsc1jB2LACqCFzrDcEpD3zL8nnim18oEwRfBoOvjdsWjHLYlh27fszKG6wlK"
+    },
+    "lang/pt.js": {
+      "role": "language",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 15142,
+      "integrity": "sha384-6/GYF5dok3ItzJ5Ahhx5Fq6NQv990lGJ8bdyI3sKSeK8Ysr47u6nvyN6zXc8Wzh5"
+    },
+    "lang/ru.js": {
+      "role": "language",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 42494,
+      "integrity": "sha384-ITyMYM6tkE0uXbaV5UoPhsW+aP4Z0rFzuPYJfAv3bJS6H4HPcnIw5PbUGJgFMFS1"
+    },
+    "lang/zh.js": {
+      "role": "language",
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 18858,
+      "integrity": "sha384-JOH4H0mYs/F2cgVrtzOIXYZYIU5U3vXeIMpjsCQmkGUpKUIa5jmKveDm1zAs2DbR"
+    }
+  }
+}
